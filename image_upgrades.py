@@ -78,7 +78,7 @@ from collections import Counter
 OPENVERSE_URL = "https://api.openverse.org/v1/images/"
 OPENVERSE_TIMEOUT = 8          # seconds per HTTP call
 OPENVERSE_PAGESIZE = 8         # candidates fetched per named query
-USER_AGENT = "msp-family-feed/1.0 (image_upgrades.py)"
+USER_AGENT = "family-guide-images/1.0"
 
 # --- Wikimedia named-venue layer -------------------------------------------------
 # Wikipedia REST summary endpoint: a direct read-only API (NOT web-page scraping),
